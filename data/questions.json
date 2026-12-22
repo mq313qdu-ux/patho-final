@@ -1,0 +1,2822 @@
+[
+  {
+    "id": "pat-d-1-q001",
+    "lectureId": "pat-d-1",
+    "text": "Which adaptation increases organ size through an increase in the number of cells?",
+    "options": [
+      "Hypertrophy",
+      "Atrophy",
+      "Metaplasia",
+      "Hyperplasia"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "pat-d-1-q002",
+    "lectureId": "pat-d-1",
+    "text": "Which is an example of physiological hypertrophy?",
+    "options": [
+      "Cardiac hypertrophy due to hypertension",
+      "Skeletal muscle enlargement in bodybuilders",
+      "Endometrial hyperplasia",
+      "Brain atrophy"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-1-q003",
+    "lectureId": "pat-d-1",
+    "text": "Myocardial hypertrophy in a patient with hypertension is an example of:",
+    "options": [
+      "Physiological hypertrophy",
+      "Pathological hypertrophy",
+      "Physiological hyperplasia",
+      "Metaplasia"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-1-q004",
+    "lectureId": "pat-d-1",
+    "text": "Proliferation of glandular epithelium in the female breast during pregnancy is an example of:",
+    "options": [
+      "Physiological hyperplasia",
+      "Pathological hypertrophy",
+      "Atrophy",
+      "Coagulative necrosis"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-d-1-q005",
+    "lectureId": "pat-d-1",
+    "text": "Atrophy resulting from nerve damage is called:",
+    "options": [
+      "Ischemic atrophy",
+      "Denervation atrophy",
+      "Physiological hyperplasia",
+      "Squamous metaplasia"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-1-q006",
+    "lectureId": "pat-d-1",
+    "text": "Barrett esophagus is an example of metaplasia involving replacement of:",
+    "options": [
+      "Columnar epithelium by squamous epithelium",
+      "Muscle by fat",
+      "Bone by cartilage",
+      "Squamous epithelium by columnar-type epithelium"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "pat-d-1-q007",
+    "lectureId": "pat-d-1",
+    "text": "Which process is typically associated with cellular swelling?",
+    "options": [
+      "Apoptosis",
+      "Necrosis",
+      "Physiological cell turnover",
+      "Metaplasia"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-1-q008",
+    "lectureId": "pat-d-1",
+    "text": "Which sequence correctly lists the nuclear changes described in necrosis?",
+    "options": [
+      "Karyolysis → hypertrophy → pyknosis",
+      "Pyknosis → karyorrhexis → karyolysis",
+      "Hyperplasia → pyknosis → metaplasia",
+      "Karyorrhexis → hyperplasia → atrophy"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-1-q009",
+    "lectureId": "pat-d-1",
+    "text": "In necrosis, cellular contents may leak out because of:",
+    "options": [
+      "An intact plasma membrane",
+      "Plasma membrane disruption",
+      "Increased cell differentiation",
+      "Formation of new cells"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-1-q010",
+    "lectureId": "pat-d-1",
+    "text": "Which of the following is a morphological feature of apoptosis?",
+    "options": [
+      "Cellular swelling",
+      "Immediate plasma membrane rupture",
+      "Loss of tissue architecture",
+      "Cell shrinkage"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "pat-d-2-q001",
+    "lectureId": "pat-d-2",
+    "text": "What is the definition of inflammation?",
+    "options": [
+      "A systemic response of avascular tissue to infection only",
+      "A local physiological response of vascularized tissue to injury",
+      "Irreversible destruction of all body cells",
+      "Permanent cessation of blood flow to an organ"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-2-q002",
+    "lectureId": "pat-d-2",
+    "text": "Which of the following is NOT one of the primary functions of inflammation?",
+    "options": [
+      "Diluting and destroying injurious agents",
+      "Walling off injurious agents",
+      "Starting the process of healing",
+      "Instantly replacing damaged tissue exclusively with bone"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "pat-d-2-q003",
+    "lectureId": "pat-d-2",
+    "text": "Which of the following is considered a HARMFUL effect of acute inflammation?",
+    "options": [
+      "Delivery of nutrients and oxygen",
+      "Digestion and destruction of normal tissue due to inappropriate or excessive response",
+      "Entry of protective antibodies",
+      "Fibrin formation for localization"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-2-q004",
+    "lectureId": "pat-d-2",
+    "text": "How do viruses typically cause inflammation?",
+    "options": [
+      "By releasing specific exotoxins",
+      "By cell death through intracellular multiplication",
+      "By synthesizing thick fibrin coatings directly",
+      "Through permanent fibroblast transformation"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-2-q005",
+    "lectureId": "pat-d-2",
+    "text": "Bacteria can release chemicals that initiate inflammation. What are these called?",
+    "options": [
+      "Antibodies and antigens",
+      "Exotoxins or endotoxins",
+      "Plasma proteins and albumins",
+      "Elastic fibers and glycoproteins"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-2-q006",
+    "lectureId": "pat-d-2",
+    "text": "Which of the following is a physical cause of inflammation?",
+    "options": [
+      "Estrogen",
+      "Formation of apoptotic bodies",
+      "Androgens",
+      "Radiation"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "pat-d-2-q007",
+    "lectureId": "pat-d-2",
+    "text": "Which of the following is categorized as a cause of inflammation due to hypersensitivity?",
+    "options": [
+      "Radiation injury",
+      "Acid and alkali burns",
+      "Systemic Lupus Erythematosus (SLE)",
+      "Fungal infections"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-d-2-q008",
+    "lectureId": "pat-d-2",
+    "text": "In the cardinal signs of inflammation, which sign is correctly paired with its Latin term?",
+    "options": [
+      "Heat — Rubor",
+      "Redness — Calor",
+      "Pain — Dolor",
+      "Swelling — Rubor"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-d-2-q009",
+    "lectureId": "pat-d-2",
+    "text": "What are the key vascular changes that occur during acute inflammation?",
+    "options": [
+      "Vasoconstriction and decreased vascular permeability",
+      "Vasodilation and increased vascular permeability",
+      "Complete cessation of capillary blood flow",
+      "Thickening of vessel walls with total loss of endothelium"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-2-q010",
+    "lectureId": "pat-d-2",
+    "text": "What are the main cells involved in chronic inflammation?",
+    "options": [
+      "Neutrophils and red blood cells",
+      "Lymphocytes, macrophages, plasma cells, fibroblasts, and endothelial cells",
+      "Adipocytes and structural keratinocytes",
+      "Eosinophils and platelets"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-2-q011",
+    "lectureId": "pat-d-2",
+    "text": "In chronic inflammation, neutrophils are typically replaced by which of the following cell types?",
+    "options": [
+      "Platelets and reticulocytes",
+      "Macrophages, lymphocytes, and plasma cells",
+      "Osteoclasts and chondrocytes",
+      "Mast cells exclusively"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-2-q012",
+    "lectureId": "pat-d-2",
+    "text": "Which of the following best describes an \"exudate\"?",
+    "options": [
+      "A protein-free ultrafiltrate of plasma caused by hydrostatic pressure alone",
+      "An extracellular fluid rich in proteins and cells",
+      "Pure water accumulation inside cells causing swelling",
+      "Intracellular fluid containing degraded DNA only"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-2-q013",
+    "lectureId": "pat-d-2",
+    "text": "Which of the following is a function of the exudate?",
+    "options": [
+      "Accelerating tissue necrosis",
+      "Diluting toxins and localizing infection via fibrin",
+      "Stopping all blood circulation to the area",
+      "Preventing drugs and antibodies from reaching bacteria"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-2-q014",
+    "lectureId": "pat-d-2",
+    "text": "Which cellular component predominates in the early stage (6–24 hours) of acute inflammation?",
+    "options": [
+      "Lymphocytes",
+      "Plasma cells",
+      "Neutrophils",
+      "Fibroblasts"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-d-2-q015",
+    "lectureId": "pat-d-2",
+    "text": "Which cells predominate in the later stages (24–48 hours) of acute inflammation?",
+    "options": [
+      "Monocytes and macrophages",
+      "Eosinophils only",
+      "Endothelial cells",
+      "Red blood cells"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-d-2-q016",
+    "lectureId": "pat-d-2",
+    "text": "Which special macroscopic pattern of acute inflammation features abundant protein-rich fluid with relatively few cells, such as in peritonitis or acute synovitis?",
+    "options": [
+      "Fibrinous",
+      "Catarrhal",
+      "Serous",
+      "Abscess"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-d-2-q017",
+    "lectureId": "pat-d-2",
+    "text": "Mucus hypersecretion accompanying acute inflammation of a mucous membrane (such as the common cold) describes which pattern?",
+    "options": [
+      "Catarrhal",
+      "Fibrinous",
+      "Serous",
+      "Purulent"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-d-2-q018",
+    "lectureId": "pat-d-2",
+    "text": "Acute pericarditis with a characteristic \"bread and butter\" appearance is an example of which pattern of acute inflammation?",
+    "options": [
+      "Serous inflammation",
+      "Fibrinous inflammation",
+      "Catarrhal inflammation",
+      "Ulcerative inflammation"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-2-q019",
+    "lectureId": "pat-d-2",
+    "text": "What is an \"Abscess\"?",
+    "options": [
+      "Loss of surface epithelium on a mucosal surface",
+      "An abnormal communication between two organs",
+      "A cavity filled with pus, including neutrophils, monocytes, and liquefied cellular debris, often walled off by fibrous tissue",
+      "A diffuse reddening of the skin caused by vasodilation"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-d-2-q020",
+    "lectureId": "pat-d-2",
+    "text": "What is an \"Ulcer\" defined as?",
+    "options": [
+      "An abnormal communication between an organ and a body surface",
+      "Loss of surface epithelium resulting from acute inflammation of an epithelial surface",
+      "A collection of blood vessels undergoing chronic fibrosis",
+      "A type of chronic fungal infection"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-2-q021",
+    "lectureId": "pat-d-2",
+    "text": "What is a \"fistula\"?",
+    "options": [
+      "A localized collection of pus deep inside the dermis",
+      "An abnormal communication between two organs, or between an organ and a body surface",
+      "Complete regeneration of surface epithelium with no scar",
+      "A permanent blockage of lymphatic drainage"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-3-q001",
+    "lectureId": "pat-d-3",
+    "text": "Which of the following best describes regeneration?",
+    "options": [
+      "Replacement of damaged tissue with fibrous tissue",
+      "Replacement of lost cells by proliferation of the same cell type",
+      "Formation of granulation tissue",
+      "Deposition of collagen without cell proliferation"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-3-q002",
+    "lectureId": "pat-d-3",
+    "text": "Which of the following is an example of healing by repair (organization)?",
+    "options": [
+      "Regeneration of liver tissue",
+      "Regeneration of skin epithelium",
+      "Myocardial infarction",
+      "Regeneration of bone marrow"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-d-3-q003",
+    "lectureId": "pat-d-3",
+    "text": "Which of the following growth factors primarily stimulates epithelial cell proliferation?",
+    "options": [
+      "VEGF",
+      "TGF-β",
+      "PDGF",
+      "EGF"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "pat-d-3-q004",
+    "lectureId": "pat-d-3",
+    "text": "Which growth factor attracts neutrophils, macrophages, and fibroblasts?",
+    "options": [
+      "EGF",
+      "PDGF",
+      "VEGF",
+      "TGF-β"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-3-q005",
+    "lectureId": "pat-d-3",
+    "text": "Which growth factor promotes angiogenesis and increases vascular permeability?",
+    "options": [
+      "VEGF",
+      "EGF",
+      "TGF-β",
+      "PDGF"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-d-3-q006",
+    "lectureId": "pat-d-3",
+    "text": "Which growth factor stimulates fibroblast proliferation and new capillary formation?",
+    "options": [
+      "PDGF",
+      "TGF-β",
+      "FGF",
+      "EGF"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-d-3-q007",
+    "lectureId": "pat-d-3",
+    "text": "Which growth factor stimulates collagen synthesis and inhibits collagen degradation?",
+    "options": [
+      "FGF",
+      "EGF",
+      "TGF-β",
+      "VEGF"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-d-3-q008",
+    "lectureId": "pat-d-3",
+    "text": "Which of the following cells is primarily responsible for the formation of fibrous scar tissue?",
+    "options": [
+      "Neutrophils",
+      "Endothelial cells",
+      "Fibroblasts",
+      "Epithelial cells"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-d-3-q009",
+    "lectureId": "pat-d-3",
+    "text": "Which of the following tissues has the capacity to re-enter the cell cycle following injury?",
+    "options": [
+      "Stable tissues",
+      "Permanent tissues",
+      "Neurons",
+      "Cardiac myocytes"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-d-3-q010",
+    "lectureId": "pat-d-3",
+    "text": "Which of the following is an example of stable tissue?",
+    "options": [
+      "Kidney",
+      "Cardiac muscle",
+      "Central nervous system",
+      "Skin epidermis"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-d-3-q011",
+    "lectureId": "pat-d-3",
+    "text": "Which of the following is classified as a permanent (nondividing) tissue?",
+    "options": [
+      "Skin epithelium",
+      "Bone marrow",
+      "Cardiac muscle",
+      "Gastrointestinal epithelium"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-d-3-q012",
+    "lectureId": "pat-d-3",
+    "text": "Which of the following is a local factor that impairs wound healing?",
+    "options": [
+      "Advanced age",
+      "Diabetes mellitus",
+      "Steroid therapy",
+      "Poor blood supply"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "pat-d-3-q013",
+    "lectureId": "pat-d-3",
+    "text": "Which of the following systemic factors can impair wound healing by reducing collagen production?",
+    "options": [
+      "Foreign bodies",
+      "Excessive wound-edge movement",
+      "Vitamin C deficiency",
+      "Local infection"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-d-3-q014",
+    "lectureId": "pat-d-3",
+    "text": "Which cells are predominantly involved in the early inflammatory phase of wound healing?",
+    "options": [
+      "Neutrophils",
+      "Fibroblasts",
+      "Endothelial cells",
+      "Epithelial cells"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-d-3-q015",
+    "lectureId": "pat-d-3",
+    "text": "Which of the following is a characteristic of the proliferative phase of wound healing?",
+    "options": [
+      "Decrease in capillaries",
+      "Fibroblast proliferation and collagen deposition",
+      "Complete scar maturation",
+      "Permanent cessation of cell proliferation"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-3-q016",
+    "lectureId": "pat-d-3",
+    "text": "Granulation tissue is primarily composed of:",
+    "options": [
+      "Mature collagen fibers only",
+      "Necrotic tissue and bacteria",
+      "New capillaries, fibroblasts, and inflammatory cells",
+      "Epithelial cells only"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-d-3-q017",
+    "lectureId": "pat-d-3",
+    "text": "Approximately what percentage of normal tensile strength is achieved by a healing wound after one week?",
+    "options": [
+      "10%",
+      "30%",
+      "50%",
+      "80%"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-d-3-q018",
+    "lectureId": "pat-d-3",
+    "text": "Healing by first intention typically occurs in:",
+    "options": [
+      "Large contaminated wounds",
+      "Clean surgical wounds with minimal tissue loss",
+      "Wounds with extensive tissue loss",
+      "Chronic infected wounds"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-3-q019",
+    "lectureId": "pat-d-3",
+    "text": "Which of the following is a characteristic of healing by second intention?",
+    "options": [
+      "Minimal scar formation",
+      "Minimal inflammation",
+      "No wound contraction",
+      "Larger scar formation with wound contraction"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "pat-d-3-q020",
+    "lectureId": "pat-d-3",
+    "text": "Which statement correctly distinguishes a keloid from a hypertrophic scar?",
+    "options": [
+      "A keloid is confined to the original wound",
+      "A hypertrophic scar extends beyond wound boundaries",
+      "A keloid extends beyond wound boundaries",
+      "A hypertrophic scar always causes contracture"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-d-4-q001",
+    "lectureId": "pat-d-4",
+    "text": "The term neoplasia literally means:",
+    "options": [
+      "New growth",
+      "Abnormal inflammation",
+      "Tissue repair",
+      "Cell death"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-d-4-q002",
+    "lectureId": "pat-d-4",
+    "text": "A neoplasm is best defined as a mass of tissue whose growth:",
+    "options": [
+      "Stops when the stimulus is removed",
+      "Exceeds and is uncoordinated with normal tissue growth",
+      "Always spreads to distant organs",
+      "Is always caused by infection"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q003",
+    "lectureId": "pat-d-4",
+    "text": "The study of tumors is called:",
+    "options": [
+      "Hematology",
+      "Oncology",
+      "Histology",
+      "Cytology"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q004",
+    "lectureId": "pat-d-4",
+    "text": "The suffix \"-oma\" usually denotes a:",
+    "options": [
+      "Malignant epithelial tumor",
+      "Benign neoplasm",
+      "Viral infection",
+      "Premalignant lesion"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q005",
+    "lectureId": "pat-d-4",
+    "text": "A benign tumor arising from adipose tissue is called:",
+    "options": [
+      "Lipoma",
+      "Liposarcoma",
+      "Fibroma",
+      "Leiomyoma"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-d-4-q006",
+    "lectureId": "pat-d-4",
+    "text": "A benign tumor arising from bone is called:",
+    "options": [
+      "Osteosarcoma",
+      "Chondroma",
+      "Osteoma",
+      "Myoma"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-d-4-q007",
+    "lectureId": "pat-d-4",
+    "text": "A benign epithelial neoplasm forming a glandular pattern is called:",
+    "options": [
+      "Papilloma",
+      "Adenoma",
+      "Carcinoma",
+      "Sarcoma"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q008",
+    "lectureId": "pat-d-4",
+    "text": "A benign epithelial tumor with finger-like or warty projections is called:",
+    "options": [
+      "Papilloma",
+      "Adenoma",
+      "Carcinoma",
+      "Sarcoma"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-d-4-q009",
+    "lectureId": "pat-d-4",
+    "text": "Which of the following is a malignant tumor despite the \"-oma\" suffix?",
+    "options": [
+      "Lipoma",
+      "Melanoma",
+      "Adenoma",
+      "Fibroma"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q010",
+    "lectureId": "pat-d-4",
+    "text": "Malignant tumors are collectively referred to as:",
+    "options": [
+      "Hematomas",
+      "Granulomas",
+      "Cancers",
+      "Papillomas"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-d-4-q011",
+    "lectureId": "pat-d-4",
+    "text": "Malignant neoplasms arising from mesenchymal tissues are called:",
+    "options": [
+      "Carcinomas",
+      "Sarcomas",
+      "Papillomas",
+      "Adenomas"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q012",
+    "lectureId": "pat-d-4",
+    "text": "Malignant neoplasms of epithelial origin are called:",
+    "options": [
+      "Sarcomas",
+      "Carcinomas",
+      "Teratomas",
+      "Fibromas"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q013",
+    "lectureId": "pat-d-4",
+    "text": "Teratomas are composed of cells derived from:",
+    "options": [
+      "Epithelial tissue only",
+      "More than one germ cell layer",
+      "Mesenchymal tissue only",
+      "Lymphoid tissue only"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q014",
+    "lectureId": "pat-d-4",
+    "text": "Pleomorphic adenoma of the salivary gland is an example of a:",
+    "options": [
+      "Teratoma",
+      "Mixed tumor",
+      "Carcinoma in situ",
+      "Sarcoma"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q015",
+    "lectureId": "pat-d-4",
+    "text": "Most benign neoplasms are:",
+    "options": [
+      "Poorly differentiated",
+      "Well differentiated",
+      "Undifferentiated",
+      "Anaplastic"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q016",
+    "lectureId": "pat-d-4",
+    "text": "Anaplasia refers to:",
+    "options": [
+      "Encapsulation of tumor cells",
+      "Lack of differentiation of tumor cells",
+      "Normal maturation of cells",
+      "Slow growth of tumor cells"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q017",
+    "lectureId": "pat-d-4",
+    "text": "Which statement about tumor growth is generally correct?",
+    "options": [
+      "All benign tumors grow rapidly",
+      "Most malignant tumors grow more rapidly than benign tumors",
+      "Growth rate is unrelated to differentiation",
+      "Malignant tumors always grow slowly"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q018",
+    "lectureId": "pat-d-4",
+    "text": "Uterine leiomyomas may increase in size during pregnancy because of:",
+    "options": [
+      "Estrogen effect",
+      "Viral infection",
+      "Metastasis",
+      "Necrosis"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-d-4-q019",
+    "lectureId": "pat-d-4",
+    "text": "Uterine leiomyomas usually regress after:",
+    "options": [
+      "Menopause",
+      "Puberty",
+      "Pregnancy",
+      "Infection"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-d-4-q020",
+    "lectureId": "pat-d-4",
+    "text": "In general, the growth rate of neoplasms correlates with their:",
+    "options": [
+      "Capsule thickness",
+      "Level of differentiation",
+      "Blood supply only",
+      "Location in the body"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q021",
+    "lectureId": "pat-d-4",
+    "text": "Benign neoplasms commonly grow as:",
+    "options": [
+      "Infiltrative destructive masses",
+      "Cohesive expansile masses",
+      "Metastatic deposits",
+      "Diffuse sheets invading vessels"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q022",
+    "lectureId": "pat-d-4",
+    "text": "The growth of malignant neoplasms is commonly characterized by:",
+    "options": [
+      "A clear capsule",
+      "Progressive infiltration and destruction of surrounding tissue",
+      "A lack of local invasion",
+      "Permanent localization"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q023",
+    "lectureId": "pat-d-4",
+    "text": "A carcinoma that has not penetrated the basement membrane is called:",
+    "options": [
+      "Metastatic carcinoma",
+      "Carcinoma in situ",
+      "Adenoma",
+      "Sarcoma"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q024",
+    "lectureId": "pat-d-4",
+    "text": "Metastasis is defined as the transfer of malignant cells to:",
+    "options": [
+      "An adjacent part of the same tumor only",
+      "A site not directly connected with the primary tumor",
+      "The basement membrane only",
+      "A regional blood vessel without spread"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q025",
+    "lectureId": "pat-d-4",
+    "text": "Which is considered the most reliable sign of malignancy?",
+    "options": [
+      "Encapsulation",
+      "Metastasis",
+      "Slow growth",
+      "Well differentiation"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q026",
+    "lectureId": "pat-d-4",
+    "text": "Which malignant tumor is noted in the lecture as rarely metastasizing?",
+    "options": [
+      "Osteosarcoma",
+      "Basal cell carcinoma",
+      "Breast carcinoma",
+      "Lung carcinoma"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q027",
+    "lectureId": "pat-d-4",
+    "text": "Seeding of the peritoneal cavity is an example of:",
+    "options": [
+      "Lymphatic spread",
+      "Hematogenous spread",
+      "Transcoelomic spread",
+      "Direct extension only"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-d-4-q028",
+    "lectureId": "pat-d-4",
+    "text": "Lymphatic spread is typical of:",
+    "options": [
+      "Sarcomas",
+      "Carcinomas",
+      "Benign tumors",
+      "Lipomas"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q029",
+    "lectureId": "pat-d-4",
+    "text": "Carcinoma of the breast commonly spreads first to the:",
+    "options": [
+      "Lungs",
+      "Axillary lymph nodes",
+      "Liver",
+      "Bones"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q030",
+    "lectureId": "pat-d-4",
+    "text": "Hematogenous spread is favored by:",
+    "options": [
+      "Sarcomas",
+      "Benign adenomas",
+      "Papillomas",
+      "Most benign tumors"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-d-4-q031",
+    "lectureId": "pat-d-4",
+    "text": "Common sites of hematogenous metastasis include the:",
+    "options": [
+      "Skin and nails",
+      "Lung and liver",
+      "Thyroid and spleen only",
+      "Stomach and pancreas only"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q032",
+    "lectureId": "pat-d-4",
+    "text": "In the TNM system, the letter T describes the:",
+    "options": [
+      "Size and extent of the primary tumor",
+      "Histological grade of the tumor",
+      "Regional lymph node involvement",
+      "Distant organ involvement"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-d-4-q033",
+    "lectureId": "pat-d-4",
+    "text": "What does M1 indicate in the TNM classification?",
+    "options": [
+      "No distant metastasis",
+      "Presence of distant metastasis",
+      "No lymph node involvement",
+      "Small primary tumor"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q034",
+    "lectureId": "pat-d-4",
+    "text": "Which indicates the absence of distant metastasis?",
+    "options": [
+      "M1",
+      "N0",
+      "M0",
+      "T0"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-d-4-q035",
+    "lectureId": "pat-d-4",
+    "text": "Which represents progressively increasing regional lymph node involvement?",
+    "options": [
+      "T1–T4",
+      "M0–M1",
+      "N0–N3",
+      "Stage 0–IV"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-d-4-q036",
+    "lectureId": "pat-d-4",
+    "text": "A patient has a primary tumor with no regional lymph node involvement and no distant metastasis. Which combination is correct?",
+    "options": [
+      "T1 N1 M1",
+      "T2 N0 M0",
+      "T3 N2 M1",
+      "T4 N3 M1"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q037",
+    "lectureId": "pat-d-4",
+    "text": "Tumor markers are biochemical substances commonly measured in:",
+    "options": [
+      "Blood",
+      "Bone only",
+      "Muscle only",
+      "Skin only"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-d-4-q038",
+    "lectureId": "pat-d-4",
+    "text": "One important clinical use of tumor markers is:",
+    "options": [
+      "Measuring blood pressure",
+      "Determining treatment effectiveness",
+      "Diagnosing all infections",
+      "Measuring bone density"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q039",
+    "lectureId": "pat-d-4",
+    "text": "Which is a commonly used tumor marker for prostate cancer?",
+    "options": [
+      "AFP",
+      "CEA",
+      "PSA",
+      "CA-125"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-d-4-q040",
+    "lectureId": "pat-d-4",
+    "text": "Elevated blood levels of PSA may raise suspicion of:",
+    "options": [
+      "Breast cancer",
+      "Prostate cancer",
+      "Pancreatic cancer",
+      "Ovarian cancer"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q041",
+    "lectureId": "pat-d-4",
+    "text": "CEA is associated with carcinomas of the:",
+    "options": [
+      "Colon, pancreas, and stomach",
+      "Brain, kidney, and lung only",
+      "Thyroid and prostate",
+      "Ovary and breast only"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-d-4-q042",
+    "lectureId": "pat-d-4",
+    "text": "AFP is also associated with which testicular tumor?",
+    "options": [
+      "Seminoma",
+      "Yolk sac tumor",
+      "Leydig cell tumor",
+      "Sertoli cell tumor"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q043",
+    "lectureId": "pat-d-4",
+    "text": "CA 15-3 is commonly associated with:",
+    "options": [
+      "Pancreatic cancer",
+      "Breast cancer",
+      "Ovarian cancer",
+      "Prostate cancer"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q044",
+    "lectureId": "pat-d-4",
+    "text": "Which marker is associated with pancreatic cancer?",
+    "options": [
+      "CA 125",
+      "CA 15-3",
+      "CA 19-9",
+      "PSA"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-d-4-q045",
+    "lectureId": "pat-d-4",
+    "text": "CA-125 is commonly associated with:",
+    "options": [
+      "Ovarian cancer",
+      "Breast cancer",
+      "Prostate cancer",
+      "Liver cancer"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-d-4-q046",
+    "lectureId": "pat-d-4",
+    "text": "Which pair is INCORRECT?",
+    "options": [
+      "PSA – Prostate cancer",
+      "CA 15-3 – Breast cancer",
+      "CA 19-9 – Pancreatic cancer",
+      "CA 125 – Prostate cancer"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "pat-d-4-q047",
+    "lectureId": "pat-d-4",
+    "text": "A patient treated for colorectal carcinoma undergoes repeated blood tests to monitor for recurrence. Which marker is most relevant?",
+    "options": [
+      "PSA",
+      "CA 125",
+      "CEA",
+      "CA 15-3"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-d-4-q048",
+    "lectureId": "pat-d-4",
+    "text": "A female patient is being monitored for ovarian cancer. Which marker is commonly used?",
+    "options": [
+      "CA 19-9",
+      "CA 125",
+      "PSA",
+      "AFP"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q049",
+    "lectureId": "pat-d-4",
+    "text": "A patient has a malignant tumor with regional lymph node involvement but no distant metastasis. Which TNM finding is most appropriate?",
+    "options": [
+      "N0 M1",
+      "N1 M0",
+      "N0 M0",
+      "N3 M1"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-d-4-q050",
+    "lectureId": "pat-d-4",
+    "text": "A patient has a high tumor marker level after completing cancer treatment. What is the appropriate interpretation?",
+    "options": [
+      "Cancer is definitively confirmed",
+      "The patient is definitely cured",
+      "Further clinical evaluation is required",
+      "The result is always normal after treatment"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-1-q001",
+    "lectureId": "pat-x-1",
+    "text": "Which adaptation increases organ size through an increase in the size of cells, with no new cells?",
+    "options": [
+      "Atrophy",
+      "Metaplasia",
+      "Hyperplasia",
+      "Hypertrophy"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "pat-x-1-q002",
+    "lectureId": "pat-x-1",
+    "text": "Physiological hypertrophy of the uterus during pregnancy is caused by:",
+    "options": [
+      "Increased workload",
+      "Estrogen",
+      "Insulin only",
+      "Androgens"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-1-q003",
+    "lectureId": "pat-x-1",
+    "text": "Benign prostatic hyperplasia is an example of pathological hyperplasia induced by:",
+    "options": [
+      "Radiation only",
+      "Vitamin C",
+      "Androgens",
+      "Estrogen"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-1-q004",
+    "lectureId": "pat-x-1",
+    "text": "Shrinkage in the size of a cell by loss of cell substance is called:",
+    "options": [
+      "Atrophy",
+      "Hypertrophy",
+      "Hyperplasia",
+      "Metaplasia"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-x-1-q005",
+    "lectureId": "pat-x-1",
+    "text": "Skeletal muscle atrophy following immobilization of a fractured bone is an example of:",
+    "options": [
+      "Ischemic atrophy",
+      "Denervation atrophy",
+      "Physiological hypertrophy",
+      "Disuse atrophy (decreased workload)"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "pat-x-1-q006",
+    "lectureId": "pat-x-1",
+    "text": "Brain atrophy in the elderly is an example of atrophy caused by:",
+    "options": [
+      "Nerve damage only",
+      "Diminished blood supply (ischemia)",
+      "Increased workload",
+      "Estrogen"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-1-q007",
+    "lectureId": "pat-x-1",
+    "text": "Which adaptation involves the reversible replacement of one adult cell type by another adult cell type?",
+    "options": [
+      "Metaplasia",
+      "Hypertrophy",
+      "Atrophy",
+      "Hyperplasia"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-x-1-q008",
+    "lectureId": "pat-x-1",
+    "text": "Replacement of the ciliated columnar cells of the trachea and bronchi by stratified squamous cells in habitual cigarette smokers is an example of:",
+    "options": [
+      "Hyperplasia",
+      "Atrophy",
+      "Squamous metaplasia",
+      "Hypertrophy"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-1-q009",
+    "lectureId": "pat-x-1",
+    "text": "Exposure of cells to severe stress or damaging agents beyond their ability to adapt results in:",
+    "options": [
+      "Hypertrophy",
+      "Cell injury",
+      "Hyperplasia",
+      "Metaplasia"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-1-q010",
+    "lectureId": "pat-x-1",
+    "text": "Which statement about cell injury is correct?",
+    "options": [
+      "It is always irreversible from the start",
+      "Irreversible injury always recovers once the stimulus is removed",
+      "It is reversible up to a point, but becomes irreversible if the stimulus persists or is severe",
+      "It never leads to cell death"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-1-q011",
+    "lectureId": "pat-x-1",
+    "text": "Which of the following are the hallmarks of reversible cell injury?",
+    "options": [
+      "Nuclear fragmentation and apoptotic bodies",
+      "ATP depletion and cellular swelling",
+      "Increased eosinophilia only",
+      "Pyknosis and karyolysis"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-1-q012",
+    "lectureId": "pat-x-1",
+    "text": "Which of the following are causes of cell injury?",
+    "options": [
+      "Hyperplasia and hypertrophy",
+      "Hypoxia, chemicals, drugs, and aging",
+      "Fibrin and exudate",
+      "Genetic factors only"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-1-q013",
+    "lectureId": "pat-x-1",
+    "text": "Failure of the energy-dependent ion pumps of the plasma membrane leads to:",
+    "options": [
+      "Cellular swelling",
+      "Fatty change",
+      "Karyorrhexis",
+      "Apoptosis"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-x-1-q014",
+    "lectureId": "pat-x-1",
+    "text": "In which conditions is reversible cellular swelling seen?",
+    "options": [
+      "Skeletal muscle of bodybuilders",
+      "Breast regression after weaning",
+      "Heart failure and renal failure",
+      "Uterine enlargement in pregnancy"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-1-q015",
+    "lectureId": "pat-x-1",
+    "text": "Fatty change (lipid vacuoles in the cytoplasm) is seen mainly in:",
+    "options": [
+      "Hepatocytes and myocardial cells",
+      "Red blood cells",
+      "Bone cells only",
+      "Neurons only"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-x-1-q016",
+    "lectureId": "pat-x-1",
+    "text": "Under light microscopy, the cytoplasm of necrotic cells shows:",
+    "options": [
+      "Lipid vacuoles only",
+      "Increased eosinophilia",
+      "Completely normal staining",
+      "Decreased eosinophilia"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-1-q017",
+    "lectureId": "pat-x-1",
+    "text": "Nuclear shrinkage with increased basophilia is called:",
+    "options": [
+      "Karyolysis",
+      "Pyknosis",
+      "Karyorrhexis",
+      "Apoptosis"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-1-q018",
+    "lectureId": "pat-x-1",
+    "text": "Nuclear fragmentation in necrotic cells is called:",
+    "options": [
+      "Karyolysis",
+      "Karyorrhexis",
+      "Pyknosis",
+      "Metaplasia"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-1-q019",
+    "lectureId": "pat-x-1",
+    "text": "Fading of chromatin basophilia with complete disappearance of the nucleus is called:",
+    "options": [
+      "Hyperplasia",
+      "Karyolysis",
+      "Karyorrhexis",
+      "Pyknosis"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-1-q020",
+    "lectureId": "pat-x-1",
+    "text": "In which type of necrosis is the basic architecture of the dead tissue preserved?",
+    "options": [
+      "Caseous necrosis",
+      "Coagulative necrosis",
+      "Fat necrosis",
+      "Liquefactive necrosis"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-1-q021",
+    "lectureId": "pat-x-1",
+    "text": "Coagulative necrosis due to ischemia is typically seen in:",
+    "options": [
+      "Myocardial infarction",
+      "Brain abscess",
+      "Acute pancreatitis",
+      "Tuberculosis"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-x-1-q022",
+    "lectureId": "pat-x-1",
+    "text": "Digestion of dead cells that transforms the tissue into a liquid mass, as in brain abscess, is called:",
+    "options": [
+      "Coagulative necrosis",
+      "Liquefactive necrosis",
+      "Caseous necrosis",
+      "Gangrenous necrosis"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-1-q023",
+    "lectureId": "pat-x-1",
+    "text": "Gangrenous necrosis usually affects:",
+    "options": [
+      "The breast after trauma",
+      "The lower leg",
+      "The brain only",
+      "The pancreas"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-1-q024",
+    "lectureId": "pat-x-1",
+    "text": "Caseous necrosis, with a friable white cheese-like appearance, is characteristic of:",
+    "options": [
+      "Brain abscess",
+      "Tuberculosis (TB)",
+      "Myocardial infarction",
+      "Acute pancreatitis"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-1-q025",
+    "lectureId": "pat-x-1",
+    "text": "In enzymatic fat necrosis, the released fatty acids combine with which element to produce chalky-white areas?",
+    "options": [
+      "Iron",
+      "Glucose",
+      "Calcium",
+      "Sodium"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-1-q026",
+    "lectureId": "pat-x-1",
+    "text": "Which of the following best describes apoptosis?",
+    "options": [
+      "An increase in the number of cells",
+      "Programmed cell death in which cells activate enzymes that degrade their own DNA and proteins",
+      "Accidental cell death with swelling and membrane rupture",
+      "Replacement of one cell type by another"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-1-q027",
+    "lectureId": "pat-x-1",
+    "text": "Why does apoptosis not elicit an inflammatory reaction?",
+    "options": [
+      "The plasma membrane remains intact and fragments are rapidly removed by phagocytes",
+      "Neutrophils always flood the area",
+      "The cell swells and bursts",
+      "The plasma membrane ruptures immediately"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-x-1-q028",
+    "lectureId": "pat-x-1",
+    "text": "Apoptotic bodies are composed of:",
+    "options": [
+      "Lipid vacuoles only",
+      "Collagen only",
+      "Cytoplasm, nuclear fragments, and organelles",
+      "Fibrin and red blood cells"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-1-q029",
+    "lectureId": "pat-x-1",
+    "text": "Apoptotic bodies are rapidly ingested by:",
+    "options": [
+      "Red blood cells",
+      "Phagocytes",
+      "Fibroblasts",
+      "Platelets"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-1-q030",
+    "lectureId": "pat-x-1",
+    "text": "Regression of the lactating breast after weaning is an example of:",
+    "options": [
+      "Pathologic hyperplasia",
+      "Coagulative necrosis",
+      "Physiologic apoptosis",
+      "Metaplasia"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-1-q031",
+    "lectureId": "pat-x-1",
+    "text": "Which of the following are pathologic causes of apoptosis?",
+    "options": [
+      "Weaning only",
+      "DNA damage by radiation or cytotoxic anticancer drugs, and viral hepatitis",
+      "Embryogenesis only",
+      "Increased workload"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-2-q001",
+    "lectureId": "pat-x-2",
+    "text": "Acid, alkali, and drugs are examples of which cause of inflammation?",
+    "options": [
+      "Chemical agents",
+      "Hypersensitivity",
+      "Physical agents",
+      "Infections"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-x-2-q002",
+    "lectureId": "pat-x-2",
+    "text": "How do parasitic infections and tuberculosis cause inflammation?",
+    "options": [
+      "Through nuclear fragmentation",
+      "Through direct exotoxins only",
+      "Through hypersensitivity reactions",
+      "Through fat saponification"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-2-q003",
+    "lectureId": "pat-x-2",
+    "text": "Rheumatic fever and rheumatoid arthritis are causes of inflammation categorized under:",
+    "options": [
+      "Physical agents",
+      "Hypersensitivity",
+      "Chemical agents",
+      "Trauma"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-2-q004",
+    "lectureId": "pat-x-2",
+    "text": "Which mechanism is responsible for heat (calor) and redness (rubor) in inflammation?",
+    "options": [
+      "Loss of function",
+      "Nerve compression only",
+      "Vasodilation",
+      "Exudate"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-2-q005",
+    "lectureId": "pat-x-2",
+    "text": "Swelling (tumor) in inflammation results from:",
+    "options": [
+      "Fibrosis",
+      "Exudate",
+      "Vasodilation only",
+      "Apoptosis"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-2-q006",
+    "lectureId": "pat-x-2",
+    "text": "Redness, one of the cardinal signs of inflammation, is known by the Latin term:",
+    "options": [
+      "Calor",
+      "Rubor",
+      "Dolor",
+      "Tumor"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-2-q007",
+    "lectureId": "pat-x-2",
+    "text": "Pain (dolor) in inflammation is caused by:",
+    "options": [
+      "Vasoconstriction only",
+      "Prostaglandins, bradykinin, and nerve compression",
+      "Apoptotic bodies",
+      "Fat necrosis"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-2-q008",
+    "lectureId": "pat-x-2",
+    "text": "Loss of function (functio laesa) in inflammation results from:",
+    "options": [
+      "Increased ATP",
+      "Pain and swelling",
+      "Hyperplasia",
+      "Metaplasia"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-2-q009",
+    "lectureId": "pat-x-2",
+    "text": "Which connective tissue cells are involved in inflammation?",
+    "options": [
+      "Osteoclasts only",
+      "Neurons",
+      "Red blood cells and platelets",
+      "Mast cells and fibroblasts"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "pat-x-2-q010",
+    "lectureId": "pat-x-2",
+    "text": "Collagen, elastic tissue, adhesive glycoproteins, proteoglycans, and basement membrane are components of the:",
+    "options": [
+      "Circulating blood cells",
+      "Connective tissue cells",
+      "Plasma proteins",
+      "Extracellular matrix"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "pat-x-2-q011",
+    "lectureId": "pat-x-2",
+    "text": "Which type of inflammation has a short duration (hours to days or weeks) with a protein-rich exudate containing inflammatory cells and debris?",
+    "options": [
+      "Acute inflammation",
+      "Chronic inflammation",
+      "Granulomatous inflammation",
+      "Fibrosis"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-x-2-q012",
+    "lectureId": "pat-x-2",
+    "text": "Which type of inflammation has a long duration (months to years) in which fibrosis and induration may develop?",
+    "options": [
+      "Acute inflammation",
+      "Chronic inflammation",
+      "Serous inflammation",
+      "Catarrhal inflammation"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-2-q013",
+    "lectureId": "pat-x-2",
+    "text": "What is the duration of chronic inflammation?",
+    "options": [
+      "Minutes to hours",
+      "Hours to days",
+      "Months to years",
+      "Days to weeks only"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-2-q014",
+    "lectureId": "pat-x-2",
+    "text": "Which cells predominate in acute inflammation?",
+    "options": [
+      "Endothelial cells only",
+      "Red blood cells",
+      "Neutrophils and macrophages",
+      "Plasma cells and fibroblasts"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-2-q015",
+    "lectureId": "pat-x-2",
+    "text": "Which of the following describes the composition of an exudate?",
+    "options": [
+      "Pure water only",
+      "Fluid rich in plasma proteins, fibrin, cells, and debris",
+      "Collagen fibers only",
+      "Lipid vacuoles only"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-2-q016",
+    "lectureId": "pat-x-2",
+    "text": "Which substances are carried by the exudate to the site of inflammation?",
+    "options": [
+      "Oxygen, nutrients, drugs, and antibodies",
+      "No useful substances",
+      "Red blood cells only",
+      "Bone cells only"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-x-2-q017",
+    "lectureId": "pat-x-2",
+    "text": "Substances that initiate and modulate the inflammatory response are called:",
+    "options": [
+      "Apoptotic bodies",
+      "Collagen fibers",
+      "Chemical mediators",
+      "Growth hormones only"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-2-q018",
+    "lectureId": "pat-x-2",
+    "text": "Microscopically, acute inflammation shows:",
+    "options": [
+      "Normal tissue with no change",
+      "Exudation of inflammatory cells, mainly neutrophils",
+      "Fibrosis only",
+      "Lymphocytes only"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-2-q019",
+    "lectureId": "pat-x-2",
+    "text": "Chronic inflammation may follow acute inflammation when:",
+    "options": [
+      "Healing is complete",
+      "The offending agent remains",
+      "There is no injury",
+      "The agent is removed immediately"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-2-q020",
+    "lectureId": "pat-x-2",
+    "text": "In chronic inflammation, proliferation of fibroblasts and formation of new vessels may lead to:",
+    "options": [
+      "Apoptosis only",
+      "Scarring and distortion of tissue architecture",
+      "No change in the tissue",
+      "Complete regeneration always"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-2-q021",
+    "lectureId": "pat-x-2",
+    "text": "Abscesses are commonly caused by bacterial infections, especially:",
+    "options": [
+      "Staphylococci",
+      "Fungi only",
+      "Viruses only",
+      "Parasites only"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-x-2-q022",
+    "lectureId": "pat-x-2",
+    "text": "Which of the following is an example of an ulcer?",
+    "options": [
+      "Common cold",
+      "Peptic ulcer",
+      "Fistula",
+      "Brain abscess"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-3-q001",
+    "lectureId": "pat-x-3",
+    "text": "The process by which the body replaces damaged tissue and restores its structure and function after injury is called:",
+    "options": [
+      "Metaplasia",
+      "Apoptosis",
+      "Wound healing",
+      "Necrosis"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-3-q002",
+    "lectureId": "pat-x-3",
+    "text": "Which of the following are examples of regeneration?",
+    "options": [
+      "Liver and skin epithelium",
+      "Keloid",
+      "Contracture",
+      "Myocardial infarction"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-x-3-q003",
+    "lectureId": "pat-x-3",
+    "text": "When the extracellular matrix (ECM) is damaged, healing occurs by:",
+    "options": [
+      "Scar formation instead of regeneration",
+      "Metaplasia",
+      "Apoptosis only",
+      "Complete regeneration always"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-x-3-q004",
+    "lectureId": "pat-x-3",
+    "text": "Wound healing depends on:",
+    "options": [
+      "Neutrophils only",
+      "Growth factors, remnants of injured tissue, endothelial cells, and fibroblasts",
+      "Red blood cells only",
+      "Necrotic tissue only"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-3-q005",
+    "lectureId": "pat-x-3",
+    "text": "During tissue repair, endothelial cells proliferate in order to:",
+    "options": [
+      "Restore normal structure",
+      "Form new blood vessels",
+      "Form fibrous scar tissue",
+      "Produce antibodies"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-3-q006",
+    "lectureId": "pat-x-3",
+    "text": "Which of the following are continuously dividing (labile) cells?",
+    "options": [
+      "Cardiac muscle, skeletal muscle, and CNS",
+      "Skin epidermis, GIT epithelium, and bone marrow",
+      "Liver, kidney, and pancreas",
+      "Neurons only"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-3-q007",
+    "lectureId": "pat-x-3",
+    "text": "Which of the following are quiescent (stable) cells?",
+    "options": [
+      "Bone marrow cells only",
+      "Liver, pancreas, and smooth muscle",
+      "Skin epidermis and GIT epithelium",
+      "Cardiac muscle and CNS"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-3-q008",
+    "lectureId": "pat-x-3",
+    "text": "Which tissues are permanent (non-dividing) and cannot regenerate?",
+    "options": [
+      "Bone marrow",
+      "Skeletal muscle and CNS",
+      "GIT epithelium",
+      "Liver and kidney"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-3-q009",
+    "lectureId": "pat-x-3",
+    "text": "Which of the following is a local factor that impairs wound healing?",
+    "options": [
+      "Diabetes mellitus",
+      "Excessive movement of the wound edge",
+      "Advanced age",
+      "Steroid therapy"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-3-q010",
+    "lectureId": "pat-x-3",
+    "text": "Which of the following are systemic factors that impair wound healing?",
+    "options": [
+      "Foreign bodies",
+      "Diabetes mellitus and advanced age",
+      "Excessive movement of the wound edge",
+      "Infection and poor blood supply"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-3-q011",
+    "lectureId": "pat-x-3",
+    "text": "Clot formation, neutrophil infiltration, and removal of debris occur in which phase of wound healing?",
+    "options": [
+      "Proliferative phase",
+      "Remodeling phase",
+      "Inflammatory phase",
+      "None of them"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-3-q012",
+    "lectureId": "pat-x-3",
+    "text": "Which of the following characterizes the remodeling (maturation) phase, which lasts weeks to months?",
+    "options": [
+      "Fibroblast proliferation only",
+      "Neutrophil infiltration",
+      "Scar strengthening and contraction with decreased capillaries and fibroblasts",
+      "Hemostasis and clot formation"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-3-q013",
+    "lectureId": "pat-x-3",
+    "text": "Re-epithelialization occurs during which phase of wound healing?",
+    "options": [
+      "None of them",
+      "Proliferative phase",
+      "Inflammatory phase",
+      "Remodeling phase"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-3-q014",
+    "lectureId": "pat-x-3",
+    "text": "Formation of new blood vessels from pre-existing vessels is called:",
+    "options": [
+      "Angiogenesis",
+      "Apoptosis",
+      "Metaplasia",
+      "Fibrosis"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-x-3-q015",
+    "lectureId": "pat-x-3",
+    "text": "Fibroblasts produce collagen and ECM components and are responsible for:",
+    "options": [
+      "Removal of bacteria",
+      "Scar strength and wound contraction",
+      "Clot formation",
+      "Antibody production"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-3-q016",
+    "lectureId": "pat-x-3",
+    "text": "Pink, soft tissue beneath the scab that indicates active healing is called:",
+    "options": [
+      "Keloid",
+      "Mature scar",
+      "Granulation tissue",
+      "Necrotic tissue"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-3-q017",
+    "lectureId": "pat-x-3",
+    "text": "Approximately what percentage of normal tensile strength is achieved by a healing wound after 3 months?",
+    "options": [
+      "30–40%",
+      "100%",
+      "10%",
+      "70–80%"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "pat-x-3-q018",
+    "lectureId": "pat-x-3",
+    "text": "Excess granulation tissue that blocks re-epithelialization is called:",
+    "options": [
+      "Granulation",
+      "Keloid",
+      "Contracture",
+      "Hypertrophic scar"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-x-3-q019",
+    "lectureId": "pat-x-3",
+    "text": "Excessive wound contraction causing deformity, common in burns, is called:",
+    "options": [
+      "Keloid",
+      "Granulation",
+      "Hypertrophic scar",
+      "Contracture"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "pat-x-3-q020",
+    "lectureId": "pat-x-3",
+    "text": "Abnormal wound healing results from:",
+    "options": [
+      "Complete regeneration",
+      "Excessive repair or inadequate healing",
+      "Healing by first intention only",
+      "Normal collagen production"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-3-q021",
+    "lectureId": "pat-x-3",
+    "text": "Severely lacerated wounds with irreparable damage to bone, blood supply, and nerves are managed by:",
+    "options": [
+      "Primary suture within 6 hours",
+      "Amputation",
+      "Daily dressing only",
+      "Leaving open for 4–6 days"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-3-q022",
+    "lectureId": "pat-x-3",
+    "text": "A raised scar that remains confined to the original wound boundaries is called:",
+    "options": [
+      "Keloid",
+      "Hypertrophic scar",
+      "Contracture",
+      "Granulation"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-3-q023",
+    "lectureId": "pat-x-3",
+    "text": "Missile injuries are managed by:",
+    "options": [
+      "Suture within 6 hours without exploration",
+      "Daily dressing only",
+      "Surgical exploration",
+      "Leaving the wound untouched"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-4-q001",
+    "lectureId": "pat-x-4",
+    "text": "Neoplasms are named according to their:",
+    "options": [
+      "Histologic type and behavioral pattern",
+      "Age and sex of the patient",
+      "Blood supply and anatomical location only",
+      "Tumor size and color only"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-x-4-q002",
+    "lectureId": "pat-x-4",
+    "text": "Which of the following is not a neoplasm despite the \"-oma\" suffix?",
+    "options": [
+      "Lipoma",
+      "Adenoma",
+      "Hematoma",
+      "Osteoma"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-4-q003",
+    "lectureId": "pat-x-4",
+    "text": "Naming neoplasms as mesenchymal or epithelial is based on their:",
+    "options": [
+      "Histologic type",
+      "Rate of growth",
+      "Mode of spread",
+      "Behavioral pattern"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-x-4-q004",
+    "lectureId": "pat-x-4",
+    "text": "Carcinomas producing a glandular microscopic pattern are called:",
+    "options": [
+      "Squamous cell carcinomas",
+      "Adenocarcinomas",
+      "Adenomas",
+      "Papillomas"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q005",
+    "lectureId": "pat-x-4",
+    "text": "Teratomas originate from totipotential stem cells normally present in the:",
+    "options": [
+      "Liver and spleen",
+      "Brain and spinal cord",
+      "Ovary and testis",
+      "Skin and nails"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-4-q006",
+    "lectureId": "pat-x-4",
+    "text": "The extent to which tumor cells resemble comparable normal cells, morphologically and functionally, is called:",
+    "options": [
+      "Metaplasia",
+      "Differentiation",
+      "Metastasis",
+      "Anaplasia"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q007",
+    "lectureId": "pat-x-4",
+    "text": "Well-differentiated hepatocellular carcinomas elaborate:",
+    "options": [
+      "Bile",
+      "Mucin",
+      "Collagen",
+      "Keratin"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-x-4-q008",
+    "lectureId": "pat-x-4",
+    "text": "Poorly differentiated or undifferentiated tumours have:",
+    "options": [
+      "Abundant keratin only",
+      "Primitive-appearing, unspecialized cells",
+      "A well-developed fibrous capsule",
+      "Cells resembling mature normal cells"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q009",
+    "lectureId": "pat-x-4",
+    "text": "The leiomyoma of the uterus is an example of a benign tumor that is:",
+    "options": [
+      "Not encapsulated",
+      "Metastasizing",
+      "Always encapsulated",
+      "Infiltrative"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-x-4-q010",
+    "lectureId": "pat-x-4",
+    "text": "Removal of a wide margin of surrounding normal tissue during excision of a malignant tumor is called:",
+    "options": [
+      "Clean margin",
+      "Cleavage plane",
+      "Safe margin",
+      "Capsule"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-4-q011",
+    "lectureId": "pat-x-4",
+    "text": "Besides basal cell carcinoma, which tumor rarely metastasizes?",
+    "options": [
+      "Breast carcinoma",
+      "Glioma",
+      "Osteosarcoma",
+      "Lung carcinoma"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q012",
+    "lectureId": "pat-x-4",
+    "text": "Osteosarcomas have usually metastasized at the time of initial discovery to the:",
+    "options": [
+      "Spleen",
+      "Lungs",
+      "Kidneys",
+      "Skin"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q013",
+    "lectureId": "pat-x-4",
+    "text": "Lung carcinomas metastasize first to the:",
+    "options": [
+      "Hilar nodes",
+      "Regional bronchial nodes",
+      "Axillary nodes",
+      "Tracheobronchial nodes"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q014",
+    "lectureId": "pat-x-4",
+    "text": "Medial breast lesions may drain through the chest wall to the nodes along the:",
+    "options": [
+      "Internal mammary artery",
+      "Common carotid artery",
+      "Femoral artery",
+      "Axillary vein"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-x-4-q015",
+    "lectureId": "pat-x-4",
+    "text": "Reactive changes in lymph nodes caused by necrotic tumor products and tumor antigens are called:",
+    "options": [
+      "Seeding",
+      "Lymphadenitis",
+      "Lymphoma",
+      "Metastasis"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q016",
+    "lectureId": "pat-x-4",
+    "text": "Other major sites of hematogenous spread include the:",
+    "options": [
+      "Cartilage and tendons",
+      "Hair and teeth",
+      "Brain and bones",
+      "Skin and nails"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-4-q017",
+    "lectureId": "pat-x-4",
+    "text": "Which pair is INCORRECT?",
+    "options": [
+      "Bronchogenic carcinoma – adrenals and brain",
+      "Prostatic carcinoma – skin and nails",
+      "Prostatic carcinoma – bone",
+      "Osteosarcoma – lungs"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q018",
+    "lectureId": "pat-x-4",
+    "text": "Nuclei of malignant tumor cells are typically:",
+    "options": [
+      "Normal in size",
+      "Enlarged and hyperchromatic",
+      "Absent",
+      "Small and uniform"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q019",
+    "lectureId": "pat-x-4",
+    "text": "The most common cancer in males is:",
+    "options": [
+      "Breast carcinoma",
+      "Bronchogenic carcinoma",
+      "Colon cancer",
+      "Leukemia"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q020",
+    "lectureId": "pat-x-4",
+    "text": "Most cancers in adults occur in those over:",
+    "options": [
+      "35 years",
+      "55 years",
+      "25 years",
+      "15 years"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q021",
+    "lectureId": "pat-x-4",
+    "text": "In children under 15 years of age, about 60% of cancer deaths are due to:",
+    "options": [
+      "Bronchogenic carcinoma",
+      "Leukemias and CNS tumors",
+      "Breast carcinoma",
+      "Colon cancer"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q022",
+    "lectureId": "pat-x-4",
+    "text": "Benzene exposure is associated with:",
+    "options": [
+      "Bronchogenic carcinoma",
+      "Colon cancer",
+      "Leukemias",
+      "Cervical carcinoma"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-4-q023",
+    "lectureId": "pat-x-4",
+    "text": "Dietary fat and fiber content are associated with:",
+    "options": [
+      "Leukemia",
+      "Bronchogenic carcinoma",
+      "Colon cancer",
+      "Cervical carcinoma"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-4-q024",
+    "lectureId": "pat-x-4",
+    "text": "A patient with a strong family history develops hundreds of colonic adenomas in the second decade of life. Which gene is most likely mutated?",
+    "options": [
+      "APC",
+      "HPV",
+      "P53",
+      "PSA"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-x-4-q025",
+    "lectureId": "pat-x-4",
+    "text": "The minimum number of colonic adenomas required for the diagnosis of FAP is:",
+    "options": [
+      "2500",
+      "100",
+      "500",
+      "10"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q026",
+    "lectureId": "pat-x-4",
+    "text": "In FAP, all cases will develop carcinoma of the colon by the age of:",
+    "options": [
+      "90",
+      "50",
+      "20",
+      "70"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q027",
+    "lectureId": "pat-x-4",
+    "text": "Familial cancers are characterized by:",
+    "options": [
+      "Early age at onset",
+      "Late age at onset",
+      "A specific marker phenotype",
+      "Single unilateral tumors only"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-x-4-q028",
+    "lectureId": "pat-x-4",
+    "text": "Bronchial dysplasia may predispose to:",
+    "options": [
+      "Bronchogenic carcinoma",
+      "Colon cancer",
+      "Leukemia",
+      "Gastric cancer"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-x-4-q029",
+    "lectureId": "pat-x-4",
+    "text": "Ulcerative colitis may predispose to:",
+    "options": [
+      "Colonic cancer",
+      "Leukemia",
+      "Gastric cancer",
+      "Lung cancer"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-x-4-q030",
+    "lectureId": "pat-x-4",
+    "text": "Which benign neoplasm can constitute a premalignant condition?",
+    "options": [
+      "Hemangioma",
+      "Villous colonic adenoma",
+      "Osteoma",
+      "Lipoma"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q031",
+    "lectureId": "pat-x-4",
+    "text": "Chemical, radiation, and viral are the three categories of:",
+    "options": [
+      "Grading",
+      "Carcinogenesis",
+      "Metastasis",
+      "Differentiation"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q032",
+    "lectureId": "pat-x-4",
+    "text": "Chemical carcinogens that require no metabolic conversion are called:",
+    "options": [
+      "Tumor markers",
+      "Direct-acting agents",
+      "Oncofetal antigens",
+      "Indirect-acting agents"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q033",
+    "lectureId": "pat-x-4",
+    "text": "The second form of cancer evoked later by alkylating agents is usually:",
+    "options": [
+      "Leukemia",
+      "Melanoma",
+      "Osteosarcoma",
+      "Breast cancer"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-x-4-q034",
+    "lectureId": "pat-x-4",
+    "text": "Aflatoxin B1, produced by Aspergillus on improperly stored grains and nuts, is strongly correlated with:",
+    "options": [
+      "Leukemia",
+      "Cervical carcinoma",
+      "Hepatocellular carcinoma",
+      "Gastric adenocarcinoma"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-4-q035",
+    "lectureId": "pat-x-4",
+    "text": "Aflatoxin B1 causes mutations in:",
+    "options": [
+      "PSA",
+      "P53",
+      "CEA",
+      "APC"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q036",
+    "lectureId": "pat-x-4",
+    "text": "Nitrites used as food preservatives cause nitrosylation of amines, forming:",
+    "options": [
+      "Alkylating agents",
+      "Nitrosamines",
+      "Aflatoxins",
+      "Oncofetal antigens"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q037",
+    "lectureId": "pat-x-4",
+    "text": "Which pair is INCORRECT?",
+    "options": [
+      "HPV 6, 11 – genital warts",
+      "HPV 1, 2, 4, 7 – cervical carcinoma",
+      "HPV 16, 18 – cervix carcinoma",
+      "HPV 1, 2, 4, 7 – skin warts"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q038",
+    "lectureId": "pat-x-4",
+    "text": "Which tumor is associated with EBV?",
+    "options": [
+      "Hepatocellular carcinoma",
+      "Burkitt lymphoma",
+      "Colon cancer",
+      "Cervical carcinoma"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q039",
+    "lectureId": "pat-x-4",
+    "text": "All EBV-associated tumors are B-cell tumors EXCEPT:",
+    "options": [
+      "Lymphomas in HIV patients",
+      "Nasopharyngeal carcinoma",
+      "Burkitt lymphoma",
+      "Hodgkin lymphoma"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q040",
+    "lectureId": "pat-x-4",
+    "text": "The percentage of hepatocellular carcinomas due to HBV or HCV infection is:",
+    "options": [
+      "100%",
+      "70–85%",
+      "30–40%",
+      "10–20%"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q041",
+    "lectureId": "pat-x-4",
+    "text": "MALT lymphoma of the stomach is associated with:",
+    "options": [
+      "Aflatoxin B1",
+      "H. pylori",
+      "HPV",
+      "HBV"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q042",
+    "lectureId": "pat-x-4",
+    "text": "Hypercalcemia in squamous cell carcinoma of the lung is mainly due to synthesis of:",
+    "options": [
+      "PSA",
+      "ACTH",
+      "PTHrP",
+      "TNF"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-4-q043",
+    "lectureId": "pat-x-4",
+    "text": "Ectopic production of ACTH by small-cell cancer of the lung causes:",
+    "options": [
+      "Hypercalcemia",
+      "Cushing syndrome",
+      "Cachexia",
+      "Trousseau syndrome"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q044",
+    "lectureId": "pat-x-4",
+    "text": "Migratory thrombophlebitis (Trousseau syndrome) occurs in:",
+    "options": [
+      "Lipoma",
+      "Pancreatic carcinoma",
+      "Basal cell carcinoma",
+      "Breast carcinoma"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q045",
+    "lectureId": "pat-x-4",
+    "text": "Clubbing of the fingers is seen in patients with:",
+    "options": [
+      "Lung carcinomas",
+      "Lipomas",
+      "Basal cell carcinoma",
+      "Uterine leiomyomas"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-x-4-q046",
+    "lectureId": "pat-x-4",
+    "text": "Cancer cachexia is caused mainly by:",
+    "options": [
+      "Estrogen",
+      "Tumor necrosis factor (TNF)",
+      "PSA",
+      "Reduced food intake"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q047",
+    "lectureId": "pat-x-4",
+    "text": "The estimate of a cancer's aggressiveness based on cytologic differentiation and the number of mitoses is called:",
+    "options": [
+      "Seeding",
+      "Metastasis",
+      "Grading",
+      "Staging"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "pat-x-4-q048",
+    "lectureId": "pat-x-4",
+    "text": "A tumor is composed of undifferentiated (anaplastic) cells. Which grade is most appropriate?",
+    "options": [
+      "Grade II",
+      "Grade IV",
+      "Grade I",
+      "Grade III"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q049",
+    "lectureId": "pat-x-4",
+    "text": "According to grading, poorly differentiated tumors have:",
+    "options": [
+      "A better prognosis always",
+      "More aggressive behavior",
+      "No relation to behavior",
+      "Less aggressive behavior"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q050",
+    "lectureId": "pat-x-4",
+    "text": "Classifying a cancer by its size, spread to regional lymph nodes, and distant metastases is called:",
+    "options": [
+      "Anaplasia",
+      "Staging",
+      "Grading",
+      "Differentiation"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q051",
+    "lectureId": "pat-x-4",
+    "text": "In the AJC system, cancers are divided into:",
+    "options": [
+      "T1 to T4 only",
+      "Stages 0 to IV",
+      "Grades I to III",
+      "N0 to N3 only"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q052",
+    "lectureId": "pat-x-4",
+    "text": "A patient has a large mass that cannot be excised. Which biopsy is most appropriate?",
+    "options": [
+      "Frozen section",
+      "Incisional biopsy",
+      "Pap smear",
+      "Excisional biopsy"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q053",
+    "lectureId": "pat-x-4",
+    "text": "During an operation, the surgeon needs a histologic evaluation within minutes. Which method is most appropriate?",
+    "options": [
+      "Excisional biopsy",
+      "Pap smear",
+      "Tumor marker assay",
+      "Frozen section"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "pat-x-4-q054",
+    "lectureId": "pat-x-4",
+    "text": "A patient has a palpable thyroid nodule. Which sampling approach is most commonly used?",
+    "options": [
+      "Tumor marker assay",
+      "Fine-needle aspiration (FNA)",
+      "Frozen section",
+      "Pap smear"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q055",
+    "lectureId": "pat-x-4",
+    "text": "The method widely used for the discovery of carcinomas of the cervix, lung and bladder is:",
+    "options": [
+      "Pap smear",
+      "Tumor markers",
+      "Frozen section",
+      "FNA"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "pat-x-4-q056",
+    "lectureId": "pat-x-4",
+    "text": "Tumor markers in the blood are NOT used for:",
+    "options": [
+      "Assisting the diagnosis",
+      "Definitive diagnosis of cancer",
+      "Detecting recurrence",
+      "Determining effectiveness of therapy"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q057",
+    "lectureId": "pat-x-4",
+    "text": "CEA and α-fetoprotein, expressed during embryogenesis but not in normal adult tissues, are called:",
+    "options": [
+      "Hormones",
+      "Oncofetal antigens",
+      "Growth factors",
+      "Tumor suppressors"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "pat-x-4-q058",
+    "lectureId": "pat-x-4",
+    "text": "Besides yolk sac tumor of the testis, α-fetoprotein is produced by:",
+    "options": [
+      "Prostatic carcinoma",
+      "Basal cell carcinoma",
+      "Hepatocellular carcinoma",
+      "Breast carcinoma"
+    ],
+    "correct": 2
+  }
+]

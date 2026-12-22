@@ -1,0 +1,66 @@
+[
+  {
+    "id": "pat-d-1",
+    "title": "Cell Injury and Cell Death",
+    "label": "المحاضرة 1",
+    "section": "مرشحات الباثو",
+    "order": 1,
+    "icon": "📘"
+  },
+  {
+    "id": "pat-d-2",
+    "title": "Acute Inflammation",
+    "label": "المحاضرة 2",
+    "section": "مرشحات الباثو",
+    "order": 2,
+    "icon": "📗"
+  },
+  {
+    "id": "pat-d-3",
+    "title": "Healing and Repair",
+    "label": "المحاضرة 3",
+    "section": "مرشحات الباثو",
+    "order": 3,
+    "icon": "📙"
+  },
+  {
+    "id": "pat-d-4",
+    "title": "Neoplasia",
+    "label": "المحاضرة 4",
+    "section": "مرشحات الباثو",
+    "order": 4,
+    "icon": "📕"
+  },
+  {
+    "id": "pat-x-1",
+    "title": "Cell Injury and Cell Death",
+    "label": "المحاضرة 1",
+    "section": "الأسئلة الإضافية",
+    "order": 5,
+    "icon": "📔"
+  },
+  {
+    "id": "pat-x-2",
+    "title": "Acute Inflammation",
+    "label": "المحاضرة 2",
+    "section": "الأسئلة الإضافية",
+    "order": 6,
+    "icon": "📓"
+  },
+  {
+    "id": "pat-x-3",
+    "title": "Healing and Repair",
+    "label": "المحاضرة 3",
+    "section": "الأسئلة الإضافية",
+    "order": 7,
+    "icon": "📒"
+  },
+  {
+    "id": "pat-x-4",
+    "title": "Neoplasia",
+    "label": "المحاضرة 4",
+    "section": "الأسئلة الإضافية",
+    "order": 8,
+    "icon": "📚"
+  }
+]

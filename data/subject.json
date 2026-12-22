@@ -1,0 +1,10 @@
+{
+  "id": "patho-final",
+  "name": "فاينل الباثو",
+  "platformTitle": "منصة QDU للاختبار التفاعلي",
+  "author": "مقتدى الكناني",
+  "contentVersion": "patho-final-1",
+  "enrichmentFiles": [
+    "enrichment.json"
+  ]
+}
